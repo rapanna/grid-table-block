@@ -1,0 +1,34 @@
+{
+  "apiVersion": 2,
+  "name": "custom/grid-table",
+  "title": "Grid Tabulka",
+  "category": "layout",
+  "icon": "table-col-after",
+  "description": "Responzivní tabulka tvořená pomocí CSS Grid.",
+  "keywords": ["table", "grid", "responsive"],
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "rows": {
+      "type": "number",
+      "default": 2
+    },
+    "columns": {
+      "type": "number",
+      "default": 2
+    },
+    "cells": {
+      "type": "array",
+      "default": []
+    },
+    "columnWidths": {
+      "type": "array",
+      "default": ["50%"]
+    }
+  },
+  "editorScript": "file:./build/index.js",
+  "editorStyle": "file:./build/style-index.css",
+  "style": "file:./build/style-index.css",
+  "render": "file:./render.php"
+}
